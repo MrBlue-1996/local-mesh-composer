@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-mesh-composer-tools"
+version = "1.0.0"
+description = "License key generation and Stripe webhook handler for Local Mesh Composer"
+authors = [{name = "ZachOS", email = "support@example.com"}]
+requires-python = ">=3.9"
+dependencies = [
+    "stripe>=7.0.0",
+    "flask>=3.0.0",
+]
+
+[project.scripts]
+generate-license = "scripts.generate_license_key:main"
+
+[tool.setuptools]
+py-modules = []

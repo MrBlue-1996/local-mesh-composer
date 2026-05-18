@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# IDEs
+.vscode/
+.idea/
+*.xcodeproj
+*.xcworkspace
+
+# macOS
+.DS_Store
+*.dSYM
+
+# Plugin binaries (except releases)
+*.vst3
+*.component
+*.aaxplugin
+
+# License keys (never commit these)
+*.lic
+license_keys.txt
+
+# Environment
+.env
+.env.local
